@@ -1,0 +1,1 @@
+1.  REDIRECT [FAQ:General 10](/FAQ:General_10 "wikilink")

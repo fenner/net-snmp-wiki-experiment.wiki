@@ -1,0 +1,17 @@
+# What is it?
+
+Various tools relating to the Simple Network Management Protocol
+including:
+
+-   An extensible agent
+-   An SNMP library
+-   tools to request or set information from SNMP agents
+-   tools to generate and handle SNMP traps
+-   a version of the unix 'netstat' command using SNMP
+-   a graphical Perl/Tk/SNMP based mib browser
+
+This package is originally based on the Carnegie Mellon University SNMP
+implementation (version 2.1.2.1), but has developed significantly since
+then.
+
+`   `[`FAQ:General`](/FAQ:General "wikilink")

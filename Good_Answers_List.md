@@ -1,0 +1,1 @@
+[Good Answers Page 1](/Good_Answers_Page_1 "wikilink")

@@ -1,0 +1,1 @@
+1.  REDIRECT [:Category:GoodAnswer](/:Category:GoodAnswer "wikilink")
